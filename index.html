@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cierre de Caja - Heladería Valeria</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Cierre de Caja</h1>
+            <p>Heladería Valeria</p>
+        </header>
+
+        <main>
+            <section class="base-caja">
+                <h2>Base de Caja</h2>
+                <div class="base-caja-container">
+                    <label for="baseCaja">Monto Base:</label>
+                    <input type="number" id="baseCaja" min="0" value="200000" placeholder="200000">
+                    <span class="info">Base inicial para el día</span>
+                </div>
+            </section>
+
+            <section class="denominaciones">
+                <h2>Billetes</h2>
+                <div class="billetes-grid">
+                    <div class="denominacion-item">
+                        <img src="100k.png" alt="$100.000" class="denominacion-img">
+                        <label for="billete100000">$100.000</label>
+                        <input type="number" id="billete100000" min="0" value="0" data-valor="100000">
+                        <span class="subtotal">0</span>
+                    </div>
+                    <div class="denominacion-item">
+                        <img src="50k.png" alt="$50.000" class="denominacion-img">
+                        <label for="billete50000">$50.000</label>
+                        <input type="number" id="billete50000" min="0" value="0" data-valor="50000">
+                        <span class="subtotal">0</span>
+                    </div>
+                    <div class="denominacion-item">
+                        <img src="20k.png" alt="$20.000" class="denominacion-img">
+                        <label for="billete20000">$20.000</label>
+                        <input type="number" id="billete20000" min="0" value="0" data-valor="20000">
+                        <span class="subtotal">0</span>
+                    </div>
+                    <div class="denominacion-item">
+                        <img src="10k.png" alt="$10.000" class="denominacion-img">
+                        <label for="billete10000">$10.000</label>
+                        <input type="number" id="billete10000" min="0" value="0" data-valor="10000">
+                        <span class="subtotal">0</span>
+                    </div>
+                    <div class="denominacion-item">
+                        <img src="5k.png" alt="$5.000" class="denominacion-img">
+                        <label for="billete5000">$5.000</label>
+                        <input type="number" id="billete5000" min="0" value="0" data-valor="5000">
+                        <span class="subtotal">0</span>
+                    </div>
+                    <div class="denominacion-item">
+                        <img src="2k.png" alt="$2.000" class="denominacion-img">
+                        <label for="billete2000">$2.000</label>
+                        <input type="number" id="billete2000" min="0" value="0" data-valor="2000">
+                        <span class="subtotal">0</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="denominaciones">
+                <h2>Monedas</h2>
+                <div class="monedas-grid">
+                    <div class="denominacion-item">
+                        <img src="1000.png" alt="$1.000" class="denominacion-img">
+                        <label for="moneda1000">$1.000</label>
+                        <input type="number" id="moneda1000" min="0" value="0" data-valor="1000">
+                        <span class="subtotal">0</span>
+                    </div>
+                    <div class="denominacion-item">
+                        <img src="500.png" alt="$500" class="denominacion-img">
+                        <label for="moneda500">$500</label>
+                        <input type="number" id="moneda500" min="0" value="0" data-valor="500">
+                        <span class="subtotal">0</span>
+                    </div>
+                    <div class="denominacion-item">
+                        <img src="200.png" alt="$200" class="denominacion-img">
+                        <label for="moneda200">$200</label>
+                        <input type="number" id="moneda200" min="0" value="0" data-valor="200">
+                        <span class="subtotal">0</span>
+                    </div>
+                    <div class="denominacion-item">
+                        <img src="100.png" alt="$100" class="denominacion-img">
+                        <label for="moneda100">$100</label>
+                        <input type="number" id="moneda100" min="0" value="0" data-valor="100">
+                        <span class="subtotal">0</span>
+                    </div>
+                    <div class="denominacion-item">
+                        <img src="50.png" alt="$50" class="denominacion-img">
+                        <label for="moneda50">$50</label>
+                        <input type="number" id="moneda50" min="0" value="0" data-valor="50">
+                        <span class="subtotal">0</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="totales">
+                <div class="totales-grid">
+                    <div class="total-item">
+                        <label>Base de Caja:</label>
+                        <span id="baseCajaDisplay">$0</span>
+                    </div>
+                    <div class="total-item">
+                        <label>Total Billetes:</label>
+                        <span id="totalBilletes">$0</span>
+                    </div>
+                    <div class="total-item">
+                        <label>Total Monedas:</label>
+                        <span id="totalMonedas">$0</span>
+                    </div>
+                    <div class="total-item gran-total">
+                        <label>Gran Total:</label>
+                        <span id="granTotal">$0</span>
+                    </div>
+                    <div class="total-item descuadre" id="descuadreItem">
+                        <label>Descuadre:</label>
+                        <span id="descuadre">$0</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="acciones">
+                <button id="btnLimpiar" class="btn btn-secondary">Limpiar</button>
+                <button id="btnImprimir" class="btn btn-primary">Imprimir</button>
+                <button id="btnWhatsapp" class="btn btn-whatsapp">Enviar a WhatsApp</button>
+            </section>
+        </main>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
